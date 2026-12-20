@@ -2,7 +2,15 @@
 
 218 skill folders by Muhammad Ali and upstream contributors. The starter installer selects seven folders covering six tools. The original 212-folder collection and its optional v1.0 media are listed below.
 
-## Start here
+## Full collection
+
+For Windows 11 extract the repository ZIP, open PowerShell in the extracted folder and run `py -3 install.py --all`. For Ubuntu use `python3 install.py --all`. Preview with `--dry-run`. Add `--update` only to replace existing copies with a local backup. Restart Codex after installation. Existing folders are skipped by default.
+
+The full installer prepares 218 entries. It adds missing metadata during installation and substitutes short defensive guidance for phishing-tester, security-audit, password-auditor and google_phone_verification. It leaves the originals in the source tree. Tool dependencies, third-party accounts and the separate v1.0 media archive are outside this installation. Some skills are platform-specific. Discovery does not prove runtime compatibility.
+
+For ChatGPT download [ChatGPT-Reference.md](ChatGPT-Reference.md) using the Raw file download and add it to a Project as a source. It contains descriptions and short excerpts for the 218 entries, without executable integrations. Use the preferences below to guide selection. Refresh the uploaded copy after changes.
+
+## Starter installation
 
 Download **Code → Download ZIP** and extract it, or clone this repository. Open a terminal in the folder containing install.py. Use Python 3.9 or newer. Review the skill instructions and scripts before use.
 
