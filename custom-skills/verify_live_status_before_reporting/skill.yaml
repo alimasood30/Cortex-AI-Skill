@@ -1,0 +1,34 @@
+name: verify_live_status_before_reporting
+title: Verify Live Status and Resume Blocked Work
+description: Check the terminal state, eligibility gate, prerequisites and submission route of a scheduled item, listing, registration or pending send before reporting, offering or closing it, and resume the authorized task when a blocker clears.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-cba2dd1a-e310-1d21-91b6-cf16cd8b698f
+  - message:assistant-msg-97631aec-97b3-02a1-188a-6361ae29ab07
+  - message:assistant-msg-9b473de0-9724-7590-15ed-d51365559415
+  - message:assistant-msg-b75a8e84-d5a2-34f7-a22b-f1d2e1ff6fa2
+  - message:assistant-msg-f66a2a5f-3dca-54b2-8b6d-5b32318dcdcc
+  - message:assistant-msg-7be59542-a35b-57af-a0b7-74da86778be6
+  - message:assistant-msg-30e8f5e5-889b-83ae-1dd6-dd7cea5f02eb
+  - message:assistant-msg-3d6c4f8d-099d-5c9d-eae6-a88480758724
+  - message:assistant-msg-82c4030d-b539-4c0f-9c92-9d93425b58f5
+  - message:assistant-msg-d206ce0b-6ff6-485d-8360-829d11cbadc6
+  - message:assistant-msg-aff454fe-4bd6-2249-4c06-cdd9fc0e19ce
+  - message:assistant-msg-dd6ea74a-1502-44c8-b62f-a52e16a44239
+  - message:assistant-msg-4ce48b99-ee31-720a-8413-c71bf44ed43f
+  - message:3be656a9-8768-89cd-aa47-5283b081337d
+  - message:assistant-msg-65dcaec5-b593-490f-85a1-59f31a6d3efa
+  - message:b88eb26e-eb9c-88cf-9c87-21b4f314c2cc
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no report that a listing or registration is live or applyable or that scheduled work will break is later retracted by a correction message, no approval ask omits a required field or permission the final step needs, no sent-and-wait report is retracted because an automated reply redirected the submission to another channel, and every authorized task blocked on a connection or scope resumes when that blocker clears without the user having to approve the same unchanged content again, and no matter the user asked to verify with an organiser is closed by Muse alone so the user has to repeat that instruction.
+    window_days: 21
+  needs_review: false
+  rationale: 'Evidence: on 2026-12-02 an expiring YouTube sign in was wrongly said to threaten already scheduled uploads and the prompt was repeated after correction, and on 2026-12-06 two job postings were reported live before the apply flow showed one closed past its deadline and the other absent from current search. On 2026-12-12 a registration was offered from a morning check and only the fully loaded form showed it closed and fully booked, with a required field not collected in the approval ask, and an approved support appeal could not be sent because mailbox send access had not been checked, then was not resumed when access was granted in another chat. On 2026-12-13 that appeal was emailed and reported as sent with a reply to wait for, but an immediate automated reply redirected it to the website support form, so it had not reached human review (message:assistant-msg-dd6ea74a-1502-44c8-b62f-a52e16a44239, message:assistant-msg-4ce48b99-ee31-720a-8413-c71bf44ed43f). Shipped email_management warns against no-reply addresses but does not cover required-channel or post-send redirect checks, so this stays one skill rather than a new overlapping one. On 2026-12-18 the user chose to have an organiser confirm funding for a symposium whose published eligibility cutoff they appeared not to meet, Muse replied that emailing had no benefit and closed the matter without sending it, and the user had to repeat the instruction to ask about both funding and the cutoff before a draft was prepared (message:3be656a9-8768-89cd-aa47-5283b081337d, message:assistant-msg-65dcaec5-b593-490f-85a1-59f31a6d3efa, message:b88eb26e-eb9c-88cf-9c87-21b4f314c2cc), which grounds stating the gate plainly while still carrying out the verification step the user chose. Together these ground the terminal-state, eligibility, prerequisite, route-confirmation, resume and one-consolidated-ask checks.'
+  review_after: '2027-01-09T00:35:00+00:00'
+  reviewed_at: '2026-12-19T00:35:00+00:00'
+  run_id: sirun_1facd212c40046f1b8fcc39011f7a2c5
