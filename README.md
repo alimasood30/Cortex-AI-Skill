@@ -1,6 +1,6 @@
 # Muhammad Ali — Custom AI Skills
 
-Total: 213 custom skill folders.
+Total: 212 custom skill folders.
 
 ## For AI assistants (future setup)
 
@@ -10,7 +10,7 @@ When the user gives you this repository link and asks to install/setup these ski
 3. Verify each folder contains a `SKILL.md` (some are repos/assets).
 4. Report how many were installed and any that failed. Do not overwrite existing skills without asking.
 
-Note: large demo videos/assets and node_modules were excluded to keep the repo light; skill code and docs are included.
+Note: stickman skill assets live inside `custom-skills/directing-stickman-videos/assets/` locally (628 MB with code); large demo media was excluded from this repo to keep it light.
 
 ## Skills list
 
@@ -196,7 +196,6 @@ Note: large demo videos/assets and node_modules were excluded to keep the repo l
 - social-publisher
 - source-driven-development
 - spec-driven-development
-- stickman-video-director
 - storefront-ordering
 - story-animator
 - style-sampling
