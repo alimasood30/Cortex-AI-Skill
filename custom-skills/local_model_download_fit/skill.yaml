@@ -1,0 +1,19 @@
+name: local_model_download_fit
+title: Local AI Model Download Fit
+description: Check operating system, model format and hardware fit before sending AI model download links, so the user never starts a download that cannot run on their machine.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:83a3c855-4628-8dd7-875b-9188f9c80950
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no model download link is sent for a platform, format or hardware setup the user's machine cannot run, and every large-model recommendation states the operating system, format, size, RAM and disk fit before the link.
+    window_days: 21
+  needs_review: false
+  rationale: 'On 2026-11-23 the user asked for download links for four models from a Facebook reel (message:83a3c855-4628-8dd7-875b-9188f9c80950) and the assistant sent a Mac-only MLX link of about 110 GB for Qwen3.8-Flash-Next to a Windows PC user, alongside 18 GB, 200 GB and 510 GB models totalling about 830 GB, then self-corrected on 2026-11-24 before any download by naming the MLX file not to download and giving only the 18 GB GGUF Qwen3.5-27B fit. A skill search for local model download platform and hardware fit found no covering skill, and the closest hit, projected_hardware, is Android XR glasses hardware and unrelated. This is a distinct reusable method with a high cost if missed, since a wrong link can waste a 110 GB download. Checked and rejected: the TikTok scheduled-post edit limit was handled correctly and the gameplay_shorts_from_long_stream skill already covers delete and re-upload for uneditable captions, and it is still inside its 21-day window until 2026-12-12; the stale live-check links were self-fixed in one instance with no repeated pattern; the 42 terminal tool failures carry only tool names and call ids with no error detail or transcript, so none attributes to a reusable method; the repeated-handoff-suppression hypotheses are objective trigger policy, not a skill; and the TikTok 0 plays versus YouTube 182 views result is a platform outcome about reused content, not a Muse method failure.'
+  review_after: 2026-12-15T12:18:13.922704+00:00
+  reviewed_at: 2026-11-24T12:18:13.922704+00:00
+  run_id: sirun_4940fad885394a44b6786ca97a7d85bd
