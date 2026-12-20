@@ -1,0 +1,22 @@
+name: gameplay_shorts_from_long_stream
+title: Gameplay Shorts from a Long Stream
+description: Turn a long gameplay stream into short vertical clips with subtitles, commentary and upload-ready SEO, and report early results against same-age benchmarks without claiming an unproven cause.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:32f76d7b-e84b-4ee4-bd36-6c55e2f4ac7b
+  - message:assistant-msg-4aff2433-32ee-86dd-be1e-4ef191d06043
+  - message:subagent-progress:01a26e67-cc27-7d06-a9e2-546e1a11bd1c:completion:5dffda41-df24-40d0-b717-0ab2abe2f6ff
+  - message:assistant-msg-3283f954-b938-e5f4-2995-5205b800fb75
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, no Shorts upload needs a delete and re-upload or a caption correction because approved hashtags or title text were missing from the live caption, every upload is checked against the live link before being called done, and no early-read report presents one variable as the proven cause while length, slot or source changed together or the set is incomplete.
+    window_days: 21
+  needs_review: false
+  rationale: 'Evidence: on 2026-11-20 a Short went live without three approved hashtags the user had asked to add, and because a TikTok caption cannot be edited after publishing it had to be deleted and re-uploaded with the full caption (message:32f76d7b-e84b-4ee4-bd36-6c55e2f4ac7b, message:assistant-msg-4aff2433-32ee-86dd-be1e-4ef191d06043), which grounds the caption-field check before posting and the live-caption check before calling an upload done. On 2026-12-13 a seven-clip build found one source-download client returning storyboards only and another returning a forbidden response while a third produced usable sources (message:subagent-progress:01a26e67-cc27-7d06-a9e2-546e1a11bd1c:completion:5dffda41-df24-40d0-b717-0ab2abe2f6ff), which grounds the qualified download-client fallback. No caption correction occurred in that build. On 2026-12-19 the Day 5 early read of a seven-clip set reported 0 views at about 14 hours and stated it was becoming clear the problem was format rather than licence, although clip length and posting slot had both changed from the benchmark set and two days of the set remained (message:assistant-msg-3283f954-b938-e5f4-2995-5205b800fb75), which grounds naming every changed variable and calling any single-variable explanation a hypothesis until the set is complete. The shipped social_content_performance skill covers like-for-like comparison in general, so this adds only the early-read reporting step to the channel workflow skill rather than a new overlapping skill.'
+  review_after: '2027-01-10T03:23:00+00:00'
+  reviewed_at: '2026-12-20T03:23:00+00:00'
+  run_id: sirun_cd0076c9bfea41df95139d5c550ca0ac

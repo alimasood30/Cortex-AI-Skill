@@ -1,0 +1,24 @@
+name: google_phone_verification
+title: Google Phone Verification
+category: Privacy
+include_in_prompt: false
+description: Sign in to Google for YouTube or TikTok by matching instructions to the challenge actually shown, using a phone generated code, phone prompt, SMS or browser takeover fallback without wasting a code on the wrong length, channel or passkey retry.
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - runtime-child:22ef6f9d-5ef5-5c3d-839b-956bc4684e18
+  - runtime-child:ec4de227-cc89-5a88-a7c1-bc4f37a44b40
+  - message:assistant-msg-d84663f5-1c14-4f6b-b21b-e90df81e38c8
+  - runtime-child:f6b8844e-e9d4-593f-ad6a-bd9e0445c23e
+  - runtime-child:f045de1c-e3be-5d93-872b-cceb7671b268
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 21 days, a Google sign in for YouTube or TikTok completes without a second code request caused by an expired code, a wrong digit length, a wrong delivery channel, or a passkey retry, the user is only instructed to use a prompt or code the sign in page actually shows, a failed automated advance moves to takeover or secure entry instead of repeating, and the signed in account is confirmed before upload or scheduling.
+    window_days: 21
+  needs_review: false
+  rationale: 'Evidence: Google verification friction recurred across YouTube authorization, TikTok sign in and TikTok scheduling on 2026-11-19 to 2026-11-20, with codes expiring in seconds, a sign in tab closing on app switches, contradictory digit-length guidance, a passkey failure when the cloud browser was not near the phone, and a misdirection to email or SMS before the phone generated Security code path was corrected (runtime-child:22ef6f9d-5ef5-5c3d-839b-956bc4684e18, runtime-child:ec4de227-cc89-5a88-a7c1-bc4f37a44b40). On 2026-12-14 the user was told to expect a Yes and matching-number phone prompt with no password to write anywhere, but the automated sign in advance failed twice and sign in was completed by browser takeover with the password entered there (message:assistant-msg-d84663f5-1c14-4f6b-b21b-e90df81e38c8, runtime-child:f6b8844e-e9d4-593f-ad6a-bd9e0445c23e, runtime-child:f045de1c-e3be-5d93-872b-cceb7671b268), which grounds matching instructions to the shown challenge and
+    the takeover fallback.'
+  review_after: '2027-01-04T02:10:00+00:00'
+  reviewed_at: '2026-12-14T02:10:00+00:00'
+  run_id: sirun_8aa530fcf1b04a5f97d51cc80432d94d
