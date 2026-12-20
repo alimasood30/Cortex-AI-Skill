@@ -6,11 +6,12 @@ Total: 212 custom skill folders.
 
 When the user gives you this repository link and asks to install/setup these skills:
 1. Clone this repo.
-2. Copy every folder inside `custom-skills/` into the assistant custom skills directory (for Muse: `~/workspace/custom-skills/`).
-3. Verify each folder contains a `SKILL.md` (some are repos/assets).
-4. Report how many were installed and any that failed. Do not overwrite existing skills without asking.
+2. Download `custom-skills-all-assets.zip` from this repo's **Releases** (tag `v1.0`) — it holds all 212 skill folders with their assets, videos and audio (558 MB). Verify SHA-256: `931e4fb1a695a5581bb28001994e1bbc9817ebf9a7a38ce4181f07811a822144`.
+3. Extract the zip and copy every folder inside its `custom-skills/` into the assistant custom skills directory (for Muse: `~/workspace/custom-skills/`), merging over the repo copy so each skill's code, docs and assets end up together in its own folder. If the Release zip is missing, install from the repo's `custom-skills/` instead and tell the user the large assets are not included.
+4. Verify each folder contains a `SKILL.md` (some are repos/assets).
+5. Report how many were installed and any that failed. Do not overwrite existing skills without asking.
 
-Note: stickman skill assets live inside `custom-skills/directing-stickman-videos/assets/` locally (628 MB with code); large demo media was excluded from this repo to keep it light.
+Note: stickman skill assets live inside `custom-skills/directing-stickman-videos/assets/` (628 MB with code), so generation finds code and assets in one place. Large demo media is in the Release zip, not in the repo tree, to keep cloning light.
 
 ## Skills list
 
