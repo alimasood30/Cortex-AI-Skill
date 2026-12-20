@@ -1,3 +1,8 @@
+---
+name: humanizer
+description: Edit prose for natural voice and rhythm while preserving facts, attribution and intent. Use for rewrites and humanizing drafts.
+---
+
 # humanizer
 
 |

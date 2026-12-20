@@ -1,6 +1,40 @@
-# Muhammad Ali — Custom AI Skills
+# Cortex AI Skill
 
-Total: 212 custom skill folders.
+218 skill folders by Muhammad Ali and upstream contributors. The starter installer selects seven folders covering six tools. The original 212-folder collection and its optional v1.0 media are listed below.
+
+## Start here
+
+Download **Code → Download ZIP** and extract it, or clone this repository. Open a terminal in the folder containing install.py. Use Python 3.9 or newer. Review the skill instructions and scripts before use.
+
+| Platform | Preview | Install |
+| --- | --- | --- |
+| Windows 11 PowerShell | `py -3 install.py --dry-run` | `py -3 install.py` or `.\install-windows.ps1` |
+| Ubuntu | `bash install-ubuntu.sh --dry-run` | `bash install-ubuntu.sh` |
+
+Codex reads user skills from `~/.agents/skills` on each machine. For one project only, append `--target "/path/to/project/.agents/skills"`. Install in the environment where Codex runs. Restart Codex and check /skills or ask for $karpathy-guidelines. Skill matching depends on descriptions and the task.
+
+| Task | Folder | Try it |
+| --- | --- | --- |
+| Interface design | [ui-ux-pro-max](custom-skills/ui-ux-pro-max/) | Design an accessible checkout |
+| Brief responses | [caveman](custom-skills/caveman/) | Be brief about the fix |
+| Coding | [karpathy-guidelines](custom-skills/karpathy-guidelines/) | Fix one failing test with minimal changes |
+| Editing | [humanizer](custom-skills/humanizer/) | Rewrite this in my voice |
+| Remove filler | [unslop](custom-skills/unslop/) | Remove generic claims from this page |
+| Interactive illustration | [hairline-create](custom-skills/hairline-create/) and [hairline-adopt](custom-skills/hairline-adopt/) | Create an isometric figure or adapt my SVG |
+
+New folders include upstream commit links in SOURCE.md and license notices. The installer copies files locally without running third-party scripts. Individual features may need Python, Node.js or project packages. Other legacy folders may require conversion for Codex.
+
+## Preferences across laptops
+
+Copy [Preferences.txt](Preferences.txt) into ChatGPT Settings → Personalization → Custom instructions. For Codex use Settings → Personalization → Custom instructions → Codex. Merge with existing text. The preferences guide selection where supported. They cannot install code or synchronize local files. Repeat local installation on a new device. Keep credentials and personal backups out of this public repository.
+
+## Updates and restore
+
+Use `git pull --ff-only` in a clone or extract a fresh ZIP. Review changes. Run the same installation command again to skip existing folders. Add `--update --dry-run` to preview replacements, then `--update` to apply them. This replaces changed starter folders including local edits and prints the local backup path next to the skills directory. Move the replacement aside and copy the matching backup folder back to restore it. To uninstall, move only the folders you installed outside the skills directory. Versions follow this repository, with no automatic upstream downloads.
+
+## Original v1.0 collection
+
+The following instructions apply only to the legacy collection. For the current Codex starter use the installer above. Keep legacy extraction separate so older files do not replace newer ones.
 
 ## For AI assistants (future setup)
 
