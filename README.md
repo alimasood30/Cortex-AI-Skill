@@ -1,6 +1,6 @@
 # Cortex AI Skill
 
-See [Mike and the nine specialists](TEAM.md) for installation and renaming.
+See [Mike and the 21 specialists](TEAM.md) for installation and renaming.
 218 skill folders by Muhammad Ali and upstream contributors. The starter installer selects seven folders covering six tools. The original 212-folder collection and its optional v1.0 media are listed below.
 
 ## Full collection
