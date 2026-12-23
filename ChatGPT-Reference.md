@@ -141,7 +141,7 @@ The creative brief, in this order:
 - Run once per request; do not re-run on a schedule unless asked.
 
 ## adaptive
-Instructions to make or update an app's UI so that it adapts to different
+Instructions to make or update an app's UI so that it adapts to different Android devices including phones, tablets, foldables, laptops, desktop, TV, Auto, and XR. It includes how to handle different window sizes, pointing devices (such as mouse) and text entry devices (such as keyboard) using the Compose MediaQuery API, and how to preserve UI, navigation, scroll, and media playback state across configuration changes (such as folding/unfolding a foldable, rotating a device, or resizing a window). It also covers multi-pane layouts using Navigation3 Scenes, adaptive UI components (such as buttons) with varying target sizes, and adaptive layouts (including navigation areas - nav rails and nav bars) using the Compose Grid and FlexBox APIs. It also covers desktop experiences with keyboard shortcuts, tooltips and custom cursors.
 # adaptive
 
 Instructions to make or update an app's UI so that it adapts to different
@@ -226,7 +226,7 @@ Steps to migrate:
 ### Step 2.1. C
 
 ## agent-reach
-Use for agent reach tasks when requested.
+Read public web and social platforms through the agent-reach command line tool. Use when built-in search or reading tools are unavailable or miss posts, comments or subtitles the user asked for. Never logs in for the user or asks for passwords.
 # agent-reach
 
 >
@@ -318,7 +318,7 @@ agent-reach read <链接>                   # 按链接自动选渠道
 
 
 ## agp-9-upgrade
-Upgrades, or migrates, an Android project to use Android Gradle Plugin
+Upgrades, or migrates, an Android project to use Android Gradle Plugin (AGP) version 9. Do not use this skill for migrating Kotlin Multiplatform (KMP) projects.
 # agp-9-upgrade
 
 Upgrades, or migrates, an Android project to use Android Gradle Plugin
@@ -413,7 +413,7 @@ Paparazzi v2.0.0-alpha04 and lower versions have issues with AGP 9. See
 [references/paparazzi-gradle-9.md](references/paparazzi-gradle-9.md) for details.
 
 ## ai-video-editor
-Analyze images, video, speech, motion, products, and websites; route local media models; auto-edit, replicate, enhance, caption, voice, assemble, annotate, validate, and export editable Timeline Studio projects and videos. Use for reference-video remakes, filter and repeated-shot reconstruction, subject-aware reframing, clip splitting, split-screen layouts, reference-frame synchronization, source-time speed curves, Color Wheels grading, ramps and holds, person or product cuto
+Analyze images, video, speech, motion, products, and websites; route local media models; auto-edit, replicate, enhance, caption, voice, assemble, annotate, validate, and export editable Timeline Studio projects and videos. Use for reference-video remakes, filter and repeated-shot reconstruction, subject-aware reframing, clip splitting, split-screen layouts, reference-frame synchronization, source-time speed curves, Color Wheels grading, ramps and holds, person or product cutout, person or object outline, authorized face swap, shot and timing reconstruction, editable beat templates, timeline markers, chapters, beat cues, review notes and ranges, supplied or web-sourced footage, cleanup, highlights, product promotion, website walkthroughs, image-to-video assisted edits, optical-flow editing, depth-assisted relighting, grayscale depth-video conversion, depth/2.5D/transition finishing, AI voiceover, subtitles, short-form production, .timeline automation, or editor evaluation.
 # edit-timeline-studio
 
 Analyze images, video, speech, motion, products, and websites; route local media models; auto-edit, replicate, enhance, caption, voice, assemble, annotate, validate, and export editable Timeline Studio projects and videos. Use for reference-video remakes, filter and repeated-shot reconstruction, subject-aware reframing, clip splitting, split-screen layouts, reference-frame synchronization, source-time speed curves, Color Wheels grading, ramps and holds, person or product cutout, person or object outline, authorized face swap, shot and timing reconstruction, editable beat templates, timeline...
@@ -574,7 +574,7 @@ Top tech tags: `canvas`, `svg`, `threejs`, `shader`, `gsap`, `css`, `ai-video`, 
 - **Claude (Opus 5.5):** the largest set, all code-driven. Prompts lean cinematic and precise — good techni
 
 ## anatomy-isometric
-Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title, hint and live readout, and calm eased motion. Use this whenever someone wants an isometric illustration, an explanatory diagram or figure for docs, a blog post, a landing page or an 
+Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title, hint and live readout, and calm eased motion. Use this whenever someone wants an isometric illustration, an explanatory diagram or figure for docs, a blog post, a landing page or an article, a "Linear-style" or "premium" technical drawing, an interactive explainer, or an SVG that shows how a system, algorithm or component works, even if they never say "isometric". Works framework-free (TypeScript/JS that writes SVG and HTML) and in React/Next.js, and can add realistic WebGL shaders (fire, exhaust, water, caustics, lamp light) that live inside the drawing in the same isometric perspective. Also prints a figure as an A4 PDF (poster, drawing or handout) and publishes it to the Anatomy community gallery when asked.
 # anatomy
 
 Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title, hint and live readout, and calm eased motion. Use this whenever someone wants an isometric illustration, an explanatory diagram or figure for docs, a blog post, a landing page or an article, a "Linear-style" or "premium" technical drawing, an interactive explainer, or an SVG that shows how a system,...
@@ -595,7 +595,7 @@ Eight complete examples ship with the skill. Open the closest one before you sta
 - `examples/ripple-tank/` is a school ripple tank on tall leg
 
 ## android-cli
-Provides instructions for installing and using the `android` CLI. The
+Provides instructions for installing and using the `android` CLI. The `android` command-line tool is a critical tool for Android development and helps you create new Android projects, install APKs onto devices and emulators and launch and run apps on them, manage and interact with Android virtual devices (including screenshots and UI inspection), manage Android SDK components, inspect built artifacts (APK, AAB, JAR, AAR) for build and optimization details, render Compose previews, look up official Android documentation, and discover and install official Android skills.
 # android-cli
 
 Provides instructions for installing and using the `android` CLI. The
@@ -659,7 +659,7 @@ Each JSON object represents a UI element in the Android app. The following prope
 - `hidden` - if true, the element is i
 
 ## android-for-cars-parked-apps
-Adapt existing Android video streaming apps, games, and web browsers
+Adapt existing Android video streaming apps, games, and web browsers to run as parked apps on Android Auto and Android Automotive OS. Covers manifest configuration, Google Play hardware feature declarations, compatibility mode, back navigation affordances, orientation and display continuity, controllable system bar insets, irregular display cutouts, driver distraction lifecycle handling, MediaSession playback restrictions with CarUxRestrictionsManager, background audio while driving, and browser sensitive data protection. Use this skill when migrating, building, or auditing parked apps for cars to meet Car App Quality guidelines. Don't use for media audio apps, templated Car App Library navigation, point of interest, internet of things, weather, or communication apps designed for use while driving.
 # android-for-cars-parked-apps
 
 Adapt existing Android video streaming apps, games, and web browsers
@@ -698,7 +698,7 @@ Search the codebase for `AndroidManifest.xml` (or create
 `res/xml/automotive_app_desc.xml`, `build.gradle`, `build.gradle.kts`
 
 ## android-intent-security
-Audits, detects, and remediates Android Intent and component security
+Audits, detects, and remediates Android Intent and component security vulnerabilities. Use this skill when auditing component configurations in AndroidManifest.xml (activities, services, receivers) or source code handling incoming Intents (getIntent, getParcelableExtra) to prevent Intent Redirection and unauthorized access. Don't use for network security, TLS configuration, or general runtime permission request flows.
 # android-intent-security
 
 Audits, detects, and remediates Android Intent and component security
@@ -754,7 +754,7 @@ Evaluate the security features of different intent delivery methods:
 | Implicit Intent | System Wide | La
 
 ## android-permissions-security
-Audits, detects gaps, and remediates Android permissions and IPC component
+Audits, detects gaps, and remediates Android permissions and IPC component security vulnerabilities. Use when reviewing AndroidManifest.xml, defining custom permissions, securing Services, Receivers, and Providers, verifying caller signatures and UID using Binder, or implementing runtime permission flows.
 # android-permissions-security
 
 Audits, detects gaps, and remediates Android permissions and IPC component
@@ -797,7 +797,7 @@ vulnerabilities, systematically inspect each area:
 | **Spoofable Caller Identity Checks** | `intent.getStringExtra("calling_package")`, `intent
 
 ## android-profiler
-Records and analyzes Android performance data and diagnoses performance
+Records and analyzes Android performance data and diagnoses performance bottlenecks across user apps, system apps, and system services, even if the user does not explicitly mention profiling or traces. Use when: recording system traces, CPU call stacks, Vulkan GPU/DRM memory, or Java/native heap profiles; analyzing Perfetto traces for UI jank, frame drops, ANRs, or app startup latency issues; investigating CPU bottlenecks, IPC/Binder storms, or thread scheduling stalls; diagnosing battery drain, modem power rails, and kernel wake locks; debugging memory pressure, Low Memory Kills (LMK), OOMs, leaks, and allocation churn; performing A/B baseline trace comparisons to find regressions; executing ad hoc PerfettoSQL queries on Android traces.
 # android-profiler
 
 Records and analyzes Android performance data and diagnoses performance
@@ -891,7 +891,7 @@ Never present motion options as a menu. Make the call, state the reasoning in on
 If the request fails this gate, say 
 
 ## animate-expo
-Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters 
+Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.
 # animate-expo
 
 Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`.
@@ -991,7 +991,7 @@ Làm theo đúng thứ tự 7 giai đoạn. Mỗi giai đoạn có prompt mẫu 
    Hỏi user để chốt logline, nhân vật, thế giới, rồi viết **Story Bible** (`STORY.md`): character lock chép nguyên văn, style lock, luật cont
 
 ## animation-performance
-Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use anim
+Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.
 # animation-performance
 
 Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations.
@@ -1229,7 +1229,7 @@ Output:
 - **Fade in / Fa
 
 ## anr-audit-and-fix
-Audits Android codebases for ANR risks and diagnoses ANR stack dumps.
+Audits Android codebases for ANR risks and diagnoses ANR stack dumps. Use this skill when scanning Android code for ANR risks or triaging ANR stack dumps. Don't use for non-ANR crashes, dropped frames, general CPU profiling, or Perfetto system traces.
 # anr-audit-and-fix
 
 Audits Android codebases for ANR risks and diagnoses ANR stack dumps.
@@ -1337,7 +1337,7 @@ interface APIError {
 // 4
 
 ## appfunctions
-Analyzes Android apps to find user workflows to expose as AppFunctions,
+Analyzes Android apps to find user workflows to expose as AppFunctions, such as creating a note, playing media, or sending a message. AI agents, voice commands, and system shortcuts then run them without opening the app UI. Generates Kotlin code with the androidx.appfunctions library, and refines KDoc and the app description so that agents choose and call functions correctly. Use this skill when discovering, implementing, documenting, testing, or upgrading AppFunctions in an Android app, including @AppFunctionDeclaration, @AppFunctionSerializable, @AppFunctionServiceEntryPoint, AppFunctionService, app_metadata.xml, appfn:instructions, adb shell cmd app_function, and legacy @AppFunction or AppFunctionConfiguration.Provider code. Don't use for building agents that call AppFunctions or for remote MCP servers.
 # appfunctions
 
 Analyzes Android apps to find user workflows to expose as AppFunctions,
@@ -1694,7 +1694,7 @@ An untested backup is a hope, not a backup. Restore testing is the strategy's lo
    Quarterly file/folder restores, yearly full
 
 ## beyondgtaclips
-Beyond Tahir's GTA 6 clipping studio. Guides the user step by step (how many clips, last 24h/48h/week, which of 5 styles; default style 1 Hook card), finds the most viewed GTA 6 streams, skips menus and waiting, picks the funniest and most shocking gameplay moments, and cuts clean 9:16 reels for TikTok, Reels, Shorts and Facebook with hook text, captions, sound design and a posting pack (A/B hooks, caption, hashtags). Five styles: hook card, stack, bubble, cinematic, breaking
+Beyond Tahir's GTA 6 clipping studio. Guides the user step by step (how many clips, last 24h/48h/week, which of 5 styles; default style 1 Hook card), finds the most viewed GTA 6 streams, skips menus and waiting, picks the funniest and most shocking gameplay moments, and cuts clean 9:16 reels for TikTok, Reels, Shorts and Facebook with hook text, captions, sound design and a posting pack (A/B hooks, caption, hashtags). Five styles: hook card, stack, bubble, cinematic, breaking news. Works in Claude (Claude Code / desktop) and ChatGPT (Codex), also Kimi, MiniMax, Gemini, or with no AI; free and local, no API keys. Any game with --topic. Use when the user wants viral clips from game streams.
 # beyondgtaclips
 
 Long streams in, clean viral clips out. **You run everything; the user only says what they want.**
@@ -1753,7 +1753,7 @@ If the user says "default", "you choose" or "just do it": 4 clips, 48 hours, sty
 Then repeat their choi
 
 ## break-ui
-Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a "Demo data / Worst case" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to "try the worst case". For visual design critique use emil-design-e
+Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a "Demo data / Worst case" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to "try the worst case". For visual design critique use emil-design-eng; for motion use review-animations.
 # break-ui
 
 Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a "Demo data / Worst case" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to "try the worst case". For visual design critique use emil-design-eng; for motion use review-animations.
@@ -1949,7 +1949,7 @@ Credential storage:
 5. Prefer `event_starts_at.user_local` and `event_ends_at.user_local` in summaries.
 
 ## camerax
-Provide technical guidance for Android camera development with CameraX.
+Provide technical guidance for Android camera development with CameraX. Use when implementing camera features, handling asynchronous recording lifecycles, wiring low-level hardware interop using CameraX, or integrating ML Kit or Media3 effects.
 # camerax
 
 Provide technical guidance for Android camera development with CameraX.
@@ -2089,7 +2089,7 @@ Compress the style, not the language. An explicit reply-language instruction win
 No "caveman mode on", no "me think", no "Ca
 
 ## choreograph
-Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + l
+Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, "one after another", crossfade, AnimatePresence mode, hero entrance, multi-step, useAnimate, "feels mechanical", "too much going on", "feels slow to open".
 # choreograph
 
 Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + content, items flying into a target). Triggers on — stagger, sequence, choreography, "one after another",...
@@ -2467,7 +2467,7 @@ A favorite artist announces a tour and the good seats sell out before you hear a
 - Ask once for missing facts, then track with what you have.
 
 ## constraint-driven-development
-Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-ignore or eslint-disable suppressions, skipped or deleted tests, assertions stripped out, unimplemented stubs, thresholds edited down. Use when no quality bar is written down, when 
+Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-ignore or eslint-disable suppressions, skipped or deleted tests, assertions stripped out, unimplemented stubs, thresholds edited down. Use when no quality bar is written down, when the user says "set up constraints" or "define our standards", when the user wants dimensions they care about — accessibility, web performance, coverage — set up as enforced constraints, when an agent keeps silencing checks or skipping tests to get to green, when you need a coverage or performance threshold and don't know what number to pick, or when an agent writes more code than anyone will read.
 # constraint-driven-development
 
 Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watches the diff for a weakened bar — new @ts-ignore or eslint-disable suppressions, skipped or deleted tests, assertions stripped out, unimplemented stubs, thresholds edited down. Use when no quality bar is written down, when the user says "set up constraints" or "define our standards", when the user wants dimensions they care about —...
@@ -2865,7 +2865,7 @@ Turn a list of debts into a payoff plan with a clear order: which debt gets ever
 - If the minimums alone exceed the monthly amount the user can pay, say so plainly and stop instead of building a plan that cannot work.
 
 ## debugging-and-error-recovery
-Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing. Use when asked what broke, why a test started failing, or why code throws, even when the diff, the function, or the stack trace is pasted inline and the cau
+Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing. Use when asked what broke, why a test started failing, or why code throws, even when the diff, the function, or the stack trace is pasted inline and the cause looks obvious from reading it, so that the cause is named, the fix is minimal, and the reply says how to confirm it.
 # debugging-and-error-recovery
 
 Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing. Use when asked what broke, why a test started failing, or why code throws, even when the diff, the function, or the stack trace is pasted inline and the cause looks obvious from reading it, so that the cause is named, the fix is minimal, and the reply says how to confirm it.
@@ -3015,7 +3015,7 @@ Before deprecating anything, answer these questions:
 | **Compulsory** | Old system has security issues, blocks progress, or 
 
 ## diagram-design
-Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, bees
+Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, or schedule network diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance.
 # diagram-design
 
 Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone,...
@@ -3073,7 +3073,7 @@ Use for any of the 51 visual types (§3) when a reader will learn more from a vi
 - Quick u
 
 ## directing-stickman-videos
-Turn topics, requirements, articles or scripts into stickman (stick figure) animated videos: explainers, short stories and faceless YouTube, Shorts or TikTok content, in styles from minimal line art and retro TV to pixel art, rubber hose and meme animation. Model Engine (A) delivers storyboards and standalone prompts, or uses available authorized tools to generate and finish videos; Code Engine (B, formerly Autopilot) produces narrated, captioned illustration-and-micro-animat
+Turn topics, requirements, articles or scripts into stickman (stick figure) animated videos: explainers, short stories and faceless YouTube, Shorts or TikTok content, in styles from minimal line art and retro TV to pixel art, rubber hose and meme animation. Model Engine (A) delivers storyboards and standalone prompts, or uses available authorized tools to generate and finish videos; Code Engine (B, formerly Autopilot) produces narrated, captioned illustration-and-micro-animation videos through configured generation tools and a local renderer. Also use for 火柴人视频 requests, and to guide installation handoff, first use and setup of this specific Skill.
 # Directing Stickman Videos
 
 - [B9 Whiteboard Animation](references/b9-live-sketch.md)
@@ -3085,7 +3085,7 @@ Use **A · Model Engine（模型引擎）** as the canonical A mode name in Chin
 A follows one staged workflow: confirm story/style/ratio/duration/sound and the storyboard → deliver standalone prompts with reference/settings guidance → offer optional built-in-browser generation of representative tests at the chosen model's lowest available resolution → after test acceptance, confirm final resolution and total credit budget → continuously produce, repair and finish the film. Prompt delivery is a complete stopping point. Reuse prior authorizations; an explicitly approved full production need not repeat a trial. Default browser-assisted generation to Google Flow for proximity to the showcased results, honoring the user's chosen platform. Read the [unified A workflow](references/mode-execution-boundaries.md#a-unified-workflow); do not ask users to choose two routes upfront. Do not imply A always requires manual editing or that every installation can automatically operate a video service. Preserve the se
 
 ## display-glasses-with-jetpack-compose-glimmer
-Provides guidelines for developing projected Android XR apps for display
+Provides guidelines for developing projected Android XR apps for display glasses using the Jetpack Compose Glimmer UI toolkit. Covers Glimmer design principles, workflows, and interaction models for the glasses form factor. Use this skill to build an Android XR Augmented Experience app with Jetpack Compose Glimmer. Don't use for audio-only AI glasses without a display, non-glasses Android XR headsets (spatial panels or 3D volumes with Jetpack Compose for XR), or phone and tablet Material 3 UIs.
 # display-glasses-with-jetpack-compose-glimmer
 
 Provides guidelines for developing projected Android XR apps for display
@@ -3246,7 +3246,7 @@ We need a primary database for the task management application. Key requirements
 - Relational data mod
 
 ## doubt-driven-development
-Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production auth, security-sensitive logic, a high-stakes migration, irreversible operations), or any time a confident output would be cheaper to verify now than to debug
+Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production auth, security-sensitive logic, a high-stakes migration, irreversible operations), or any time a confident output would be cheaper to verify now than to debug later.
 # doubt-driven-development
 
 Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production auth, security-sensitive logic, a high-stakes migration, irreversible operations), or any time a confident output would be cheaper to verify now than to debug later.
@@ -3353,7 +3353,7 @@ async function addToCart(sku, qty) {
 - Single page or 3-
 
 ## edge-to-edge
-Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge
+Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge support and troubleshoot common issues. Use this skill to fix UI components (like buttons or lists) that are obscured by or overlapping with the navigation bar or status bar, fix IME insets, and fix system bar legibility.
 # edge-to-edge
 
 Use this skill to migrate your Jetpack Compose app to add adaptive edge-to-edge
@@ -3521,7 +3521,7 @@ After: transition: transform 200ms var(--ease-out)
 Before: 
 
 ## engage-sdk-integration
-Helps developers integrate, debug, and resolve Play Engage SDK implementation
+Helps developers integrate, debug, and resolve Play Engage SDK implementation issues. Use when adding Engage SDK support, generating publishing code, mapping data classes to entities, or fixing SDK-related errors.
 # engage-sdk-integration
 
 Helps developers integrate, debug, and resolve Play Engage SDK implementation
@@ -3871,7 +3871,7 @@ export function TaskList({ tasks, onToggle, onDelete }: { tasks: Task[] } & Pick
       {tasks.map(task => <TaskItem
 
 ## gameplay_shorts_from_long_stream
-## Lock the brief before you render
+Cut vertical gameplay shorts from a long stream. Use to confirm the source, scene timestamps, target length and format, then render, caption and check each short.
 # Gameplay Shorts from a Long Stream
 
 ## Lock the brief before you render
@@ -3965,7 +3965,7 @@ Turn a yard, a patch of sun, and a hardiness zone into a garden plan you can act
 - Ask about sun and space before choosing plants; do not guess the light a bed gets.
 
 ## gestures
-Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Va
+Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, "doesn't follow my finger", "jumps when I let go", "can't grab it mid-animation".
 # gestures
 
 Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, "doesn't follow my finger", "jumps...
@@ -4063,7 +4063,7 @@ occasion, or the budget), never a generic reason like "they'll love it."
   user asks for a stretch option.
 
 ## git-workflow-and-versioning
-Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog. Use when asked to write a commit message or a changelog
+Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog. Use when asked to write a commit message or a changelog entry for a change, or to split a change into commits, even when the diff is pasted inline and the message seems easy to write from it.
 # git-workflow-and-versioning
 
 Structures git workflow practices. Use when making any code change. Use when committing, branching, resolving conflicts, splitting uncommitted work in a messy working tree into clean atomic commits, opening or reviewing a pull request (PR), pushing to a remote, or when you need to organize work across multiple parallel streams. Use when cutting a release, choosing a semantic version bump, tagging, or writing a changelog. Use when asked to write a commit message or a changelog entry for a change, or to split a change into commits, even when the diff is pasted inline and the message seems easy...
@@ -4142,7 +4142,7 @@ Prevents invalid email formats from reaching the database.
 Uses Zod schema validation at the route handler l
 
 ## glance-appwidget-updates-and-memory
-Manages Android AppWidget state updates, background syncs, and RemoteViews
+Manages Android AppWidget state updates, background syncs, and RemoteViews bitmap memory limits with Jetpack Glance (androidx.glance:glance-appwidget) and AppWidgetProvider receivers on Android 17 (API 37). Use this skill when configuring Android 17 (API level 37) compileSdk/targetSdk and AndroidManifest.xml widget receivers, refreshing frozen or stale Glance widget UI after CoroutineWorker DataStore preference updates (updateAppWidgetState), downsampling images within the WindowMetrics memory limit for SizeMode.Responsive, SizeMode.Exact, or LazyColumn, sharing content:// URIs with FileProvider, or fixing ActionCallback NoSuchMethodException and AppWidgetProvider ForegroundServiceStartNotAllowedException crashes with WorkManager. Don't use for Glance layout templates (suggest the glance-canonical-layouts skill) or in-app Compose screens.
 # glance-appwidget-updates-and-memory
 
 Manages Android AppWidget state updates, background syncs, and RemoteViews
@@ -4174,7 +4174,7 @@ layout templates, suggest the `glance-canonical-layouts` skill.
 - **Prefer in-memory `Bitmap`s over `FileProvider` `content://` URIs** : On Android 17 (`targetSdk >= 37`), bitmap-backed `Icon`s count toward the cap alongside `Bitmap`s. Pass downsampled bitmaps directly in memory with `androidx.glance.ImageProvider(bit
 
 ## glance-canonical-layouts
-Use this skill to create home screen widgets using Jetpack Glance Canonical
+Use this skill to create home screen widgets using Jetpack Glance Canonical Layouts from the Android Platform Samples project, or when asked to implement standard widget layout patterns (including Check List, Image Grid, Snap Scrolling, and Standard Toolbar).
 # glance-canonical-layouts
 
 Use this skill to create home screen widgets using Jetpack Glance Canonical
@@ -4846,7 +4846,7 @@ Start broad, then go deep based on the user's question.
 **Step 1 — Overview:** Pull the categories relevant to the question using the per-category tools (`get_conditions`, `get_medications`, `get_vitals`, `get_allergies`, `g
 
 ## humanizer
-Edit prose for natural voice and rhythm while preserving facts, attribution and intent. Use for rewrites and humanizing drafts.
+Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.
 # humanizer
 
 |
@@ -5293,7 +5293,7 @@ Fit beats fame. A micro-creator your buyers trust outperforms a celebrity they d
 **Contract essentials.** Deliverables (format, count, timeline) → usage rights (duration, channels, paid amplification) → exclusiv
 
 ## ink-app-builder
-Adds inking and freehand drawing capabilities to an Android app using
+Adds inking and freehand drawing capabilities to an Android app using Jetpack Ink (androidx.ink) and Compose. Use this skill when implementing stylus or touch drawing surfaces, rendering wet and dry ink strokes, configuring stock brushes (pressure pen, marker, highlighter), implementing geometry-based erasing, linear undo and redo history, or stroke persistence with Room. Delivers working Compose and ViewModel implementations. Don't use for View-based (XML) inking or programmatic custom BrushFamily creation. For custom BrushFamily creation, custom tip shapes, or behavior node graphs, suggest the ink-custom-brush-builder skill.
 # ink-app-builder
 
 Adds inking and freehand drawing capabilities to an Android app using
@@ -5349,7 +5349,7 @@ androidx-input-motionprediction = { module = "androidx.input:input-motionpredict
 # Persistence (kotlinx.serialization 
 
 ## ink-custom-brush-builder
-Creates custom BrushFamily definitions for an Android app using Jetpack
+Creates custom BrushFamily definitions for an Android app using Jetpack Ink (androidx.ink 1.1.0-alpha03 and higher). Use this skill when configuring custom BrushTip shapes, adding pressure, tilt, speed, or noise sensitivity using BrushBehavior node graphs, creating multi-coat layered brushes, applying tiling or particle stamping textures, configuring SlidingWindowModel input smoothing, or serializing brushes. Delivers complete Kotlin BrushFamily, BrushCoat, BrushTip, BrushPaint, and BrushBehavior implementations. Don't use for View-based (XML) inking, Compose drawing surface setup, or stock brush selection. For Compose drawing surface setup, InProgressStrokes wet and dry rendering, eraser, or persistence, suggest the ink-app-builder skill.
 # ink-custom-brush-builder
 
 Creates custom BrushFamily definitions for an Android app using Jetpack
@@ -5445,7 +5445,7 @@ Keep a simple log of the recurring things in your life: haircuts, nail trims, oi
 - Reminders are suggestions only. Never book, order, or schedule anything on the user's behalf.
 
 ## interview-me
-Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an ask is underspecified ("build me X" without "for whom" or "why now"), when the user explicitly invokes ("interview me", "grill me", "are we sure?", "stress-test my thinking"), or when you catch yourself silently filling in ambiguous requirements before any plan, spec, or code ex
+Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an ask is underspecified ("build me X" without "for whom" or "why now"), when the user explicitly invokes ("interview me", "grill me", "are we sure?", "stress-test my thinking"), or when you catch yourself silently filling in ambiguous requirements before any plan, spec, or code exists.
 # interview-me
 
 Extracts what the user actually wants instead of what they think they should want. Achieves this through one-question-at-a-time interview until ~95% confidence about the underlying intent. Use when an ask is underspecified ("build me X" without "for whom" or "why now"), when the user explicitly invokes ("interview me", "grill me", "are we sure?", "stress-test my thinking"), or when you catch yourself silently filling in ambiguous requirements before any plan, spec, or code exists.
@@ -5530,7 +5530,7 @@ Turn a job posting and the user's own background notes into a focused prep sheet
 - If the posting is missing (no text or link), ask for it before drafting questions, and say plainly that questions drafted without it are generic.
 
 ## ios-to-android
-Use for ANY task that ports or implements Android functionality from\
+Use for ANY task that ports or implements Android functionality from an iOS/Swift codebase — including single-feature tasks (BLE scanning, location/GPS tracking, billing, Health Connect, background work, database, one screen), not just full-app migrations. Primary coordinating skill for migrating iOS apps and subsystems to Android (Jetpack Compose, Room, Kotlin Coroutines and Flow, Architecture Components). Handles both full-app greenfield migrations and scoped sub-component feature migrations: Info.plist permissions and AndroidManifest.xml mapping (Android 14+ runtime permissions and foreground service types), SwiftUI views and screen layouts, CoreData/Room, StoreKit/Google Play Billing (in-app subscriptions and purchases), HealthKit/Health Connect, CoreBluetooth/BLE, CoreLocation/GPS, BGTaskScheduler/WorkManager, and UserDefaults/DataStore. Don't use for Android-only work with no iOS source, for converting Android XML Views to Compose, or for building or changing iOS apps.
 # ios-to-android
 
 Use for ANY task that ports or implements Android functionality from\
@@ -5580,7 +5580,7 @@ request and workspace:
 > **Important:** **This gate is mandatory.** Reading `SKILL.md` alone is **not** sufficient to co
 
 ## jetpack-compose-performance
-Diagnose and optimize Android Jetpack Compose UI code. Use this skill
+Diagnose and optimize Android Jetpack Compose UI code. Use this skill when analyzing performance bottlenecks of existing code to minimize recomposition overhead and prevent dropped frames and UI lag.
 # jetpack-compose-performance
 
 Diagnose and optimize Android Jetpack Compose UI code. Use this skill
@@ -5616,7 +5616,7 @@ place:
 - **Explicit `remember` Keys \& Slot Overhead** : Always pass all input variables and composable parameters referenced inside `remember` as calculation keys. Remember that `remember` stores `keys + 1` objects in the sl
 
 ## job-application-assistant
-Use for job application assistant tasks when requested.
+Assists with job applications: evaluating job postings, tailoring CVs, writing cover letters, and preparing for interviews. Triggers on keywords like: job posting, job application, CV, cover letter, resume, interview prep, job fit, career, application, apply, ansøgning, stilling
 # job-application-assistant
 
 >
@@ -5663,7 +5663,7 @@ When the user provides a job posting (URL or text), follow this workflow:
 - Follow **`/apply` Step 6b** (`.claude/commands/apply.md`) exactly: same header, same match-then-update rule, same `drafted` row, same posting archive, same prohibition on touching `job_scraper/seen_jobs.json`. It is stated there once so the two paths cannot drift. Four of its values are named in `/apply`'s own terms: `cv_file`/`cover_letter_file` are the paths written in Steps 2 and 3 here, `source` is the posting URL from
 
 ## job-scraper
-Use for job scraper tasks when requested.
+Finds new job postings matching your profile via the portal-search CLIs installed in .agents/skills/ (copied from community-portals or built with /add-portal), with WebSearch as the fallback. Deduplicates across runs. Triggers on: job scrape, find jobs, search jobs, new jobs, job search, scrape jobs, /scrape
 # scrape
 
 >
@@ -5837,7 +5837,7 @@ The directory is the identity backbone — compromise it and every downstream sy
 1. **Inventory integrations:** list every application 
 
 ## leanback-to-compose-tv-migration
-Provides instructions and architectural patterns for migrating Android
+Provides instructions and architectural patterns for migrating Android TV applications from legacy Leanback UI Toolkit, Android Views, or Support Fragments to Jetpack Compose for TV (androidx.tv). Use this skill for Leanback to Compose migrations, including browse screen, settings screen, authentication screen, login screen, or video playback screen migrations, or when replacing BrowseSupportFragment, LeanbackSettingsFragment, PreferenceFragment, BaseLeanbackPreferenceFragmentCompat, VideoSupportFragment, GuidedStepSupportFragment, SearchSupportFragment, VerticalGridSupportFragment, Presenter, ArrayObjectAdapter, or CursorMapper with modern Compose equivalents, implementing immersive carousels with focus memory, Media3 video playback with PlayerSurface, or custom 10-foot hero layouts.
 # leanback-to-compose-tv-migration
 
 Provides instructions and architectural patterns for migrating Android
@@ -5957,7 +5957,7 @@ This skill covers the Linux fundamentals that come up constantly: navigating and
 - **Memory.** `free`, `/proc/meminfo`, OOM killer (check `dmesg` for kills), swap (emergency headroom, not a s
 
 ## litert-lm
-Builds an Android app that runs an open text LLM on the device, on the
+Builds an Android app that runs an open text LLM on the device, on the CPU or the GPU, with the LiteRT-LM Kotlin API (com.google.ai.edge.litertlm:litertlm-android). Use this skill when creating a chat, summarization, or extraction feature with a .litertlm model from Hugging Face litert-community (Gemma, Qwen, Llama, Phi), including the Gradle dependency, the GPU manifest entries, getting the model file onto the device, Engine initialization off the main thread, a streamed multi-turn Conversation with sendMessageAsync, and the AndroidViewModel and Compose screen. Don't use for running .tflite vision, audio, or embedding models with the CompiledModel API, for image or audio input, tool calling, or NPU backends, or for converting models.
 # litert-lm
 
 Builds an Android app that runs an open text LLM on the device, on the
@@ -6022,7 +6022,7 @@ version 2.4.0, while maximum supported version is 2.3.0`. Pick one fix:
 - **Path B** : Keep the Hilt version and add a later version of the metadata reader to
 
 ## litert-runtime
-Configures and implements LiteRT (.tflite) on-device inference on Android
+Configures and implements LiteRT (.tflite) on-device inference on Android in Kotlin using the CompiledModel API on CPU and GPU. Use this skill for any Android LiteRT or .tflite task, including Gradle setup, image classification or vision/audio/embedding helpers, TensorBuffer reuse, CPU memory optimization, Bitmap preprocessing, AndroidViewModel GPU-to-CPU fallback with warm-up on a single-thread dispatcher, LiteRT in Google Play services (play-services-litert), migrating from legacy org.tensorflow.lite.Interpreter, GpuDelegate, or play-services-tflite, and latency benchmarking. Don't use for running generative text LLMs with .litertlm files or for Python model conversion.
 # litert-runtime
 
 Configures and implements LiteRT (.tflite) on-device inference on Android
@@ -6053,7 +6053,7 @@ skill.
 - **Runtime choice** : Before Step 1, you must read [LiteRT in Google Play services](references/play-services.md) and choose the runtime. Use the Google Play services r
 
 ## local_model_download_fit
-## Check the machine before you list models
+Check which local AI models fit a machine before downloading them. Use when choosing, sizing or downloading a model to run locally.
 # Local AI Model Download Fit
 
 ## Check the machine before you list models
@@ -6178,7 +6178,7 @@ END SCREEN:       Last 20 seconds (YouTube end screen cards)
 Deploy **major interrupts** every **60-90 seconds** and **minor
 
 ## magic-moment
-Make a "magic moment" video — turn a creator's talking-head recording into a vertical video preserving the source narration where their Muse story replays through artifacts and brief exchanges synced to their voiceover — bubbles, typing, emoji reactions, real widgets and pages, message sounds, closing Muse lockup finisher. Use whenever a user with talking-head or selfie footage wants it turned into a shareable clip of their Muse story — "make a magic moment", "turn this video
+Make a "magic moment" video — turn a creator's talking-head recording into a vertical video preserving the source narration where their Muse story replays through artifacts and brief exchanges synced to their voiceover — bubbles, typing, emoji reactions, real widgets and pages, message sounds, closing Muse lockup finisher. Use whenever a user with talking-head or selfie footage wants it turned into a shareable clip of their Muse story — "make a magic moment", "turn this video of me into...", "add the chat over my video", "retell what Muse did for me" — even if they never say the words "magic moment".
 # magic-moment
 
 Make a "magic moment" video — turn a creator's talking-head recording into a vertical video preserving the source narration where their Muse story replays through artifacts and brief exchanges synced to their voiceover — bubbles, typing, emoji reactions, real widgets and pages, message sounds, closing Muse lockup finisher. Use whenever a user with talking-head or selfie footage wants it turned into a shareable clip of their Muse story — "make a magic moment", "turn this video of me into...", "add the chat over my video", "retell what Muse did for me" — even if they never say the words "magic...
@@ -6358,7 +6358,7 @@ It prints one line, `resolved <id> → <path> (<type>, <metadata>)`. List reusab
 **HeyGen.** `npx hyperframes media-use generate` makes images, shots, talking photos, voices and music on the sign-in alone. Helpers and direct recipes need the [`heygen` CLI](https://developers.heygen.com/cli); if it is missing, give the link and wait until they say it is installed. Direct `heygen` recipes bill that C
 
 ## media3-cast-integration
-Implements Google Cast support in Android apps using Jetpack Media3.
+Implements Google Cast support in Android apps using Jetpack Media3. Handles adding build dependencies, updating manifest, configuring OptionsProvider, and managing CastPlayer or RemoteCastPlayer for playback in both Compose and View-based UIs. Use when adding Cast functionality or migrating from legacy Cast SDK to Media3 Cast.
 # media3-cast-integration
 
 Implements Google Cast support in Android apps using Jetpack Media3.
@@ -6479,7 +6479,7 @@ MFA rollout is change management disguised as a security project: the technology
 1. **Inventory and prioritize:** list all authentication surfaces (SSO apps, VPN, admin consoles, legacy apps, service accounts). Rank by risk: privileged access and internet-facing
 
 ## migrate-xml-views-to-jetpack-compose
-Provides a structured workflow for migrating an Android XML View to Jetpack
+Provides a structured workflow for migrating an Android XML View to Jetpack Compose. This skill details the step-by-step process, from planning and dependency setup, to theming and layout migration, validation and XML cleanup. Use this skill when you need to migrate an XML View to Jetpack Compose in an Android project. It solves the problem of converting the UI of a legacy XML View into modern, declarative Compose components while maintaining interoperability.
 # migrate-xml-views-to-jetpack-compose
 
 Provides a structured workflow for migrating an Android XML View to Jetpack
@@ -6559,7 +6559,7 @@ theming is missing, initialize it. For Material-based projects, follow
 [Material 3 migration guidelines](references/android/develop/ui/compose/designsystems/
 
 ## ml-kit-genai-prompt-api
-Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use
+Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use this skill to send natural language requests on-device to Gemini Nano, use structured output with Prompt API, implement prefix caching, optimize the current prompt, or apply best practices."
 # ml-kit-genai-prompt-api
 
 Analyzes Android codebases to implement ML Kit GenAI Prompt API. Use
@@ -6658,7 +6658,7 @@ these rules:
        var title: String 
 
 ## mlkit-agent-api
-Builds autonomous on-device agentic workflows in Android apps using the
+Builds autonomous on-device agentic workflows in Android apps using the ML Kit GenAI Agent API powered by Gemini Nano and AICore. Use this skill when implementing conversational agents, multi-turn chat with AgentSession in a ViewModel, autonomous tool calling using Android AppFunctions (@AppFunctionDeclaration and AppFunctionAgentTools.discover), ephemeral single-turn execution with runner.runSingleTurnAsync, or handling GenAiException error resilience. It solves the problem of orchestrating local reasoning loops, typed tool dispatch, and session persistence on-device with zero cloud latency and privacy preservation. Don't use for cloud-based Gemini models or Vertex AI, single-turn text generation without agent loops (suggest Prompt API), or non-Android platforms.
 # mlkit-agent-api
 
 Builds autonomous on-device agentic workflows in Android apps using the
@@ -6754,7 +6754,7 @@ class ChatViewModel : ViewModel() {
     val uiStat
 
 ## mobile-native
-Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being
+Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something "works in Chrome but feels wrong on my phone", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.
 # mobile-native
 
 Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something "works in Chrome but feels wrong on my phone", when building a PWA, a...
@@ -6912,7 +6912,7 @@ Make watching a film with an assistant feel like watching with a knowledgeable f
 - If a production or cast fact cannot be checked, say it is unverified instead of presenting it as settled.
 
 ## navigation-3
-Learn how to install and migrate to Jetpack Navigation 3, and how to
+Learn how to install and migrate to Jetpack Navigation 3, and how to implement features and patterns such as deep links, multiple backstacks, scenes (dialogs, bottom sheets, list-detail, two-pane, supporting pane), conditional navigation (such as logged-in navigation versus anonymous), returning results from flows, integration with Hilt, ViewModel, Kotlin, and view interoperability.
 # navigation-3
 
 Learn how to install and migrate to Jetpack Navigation 3, and how to
@@ -6968,7 +6968,7 @@ Code examples showcasing common patterns.
 - *[Two pane Scene](references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md)*: Demonstrates how to implement adaptive two-pane layouts using the Navigation 3 Scene
 
 ## navigation-event
-Intercept back gestures and run Predictive Back animations using the
+Intercept back gestures and run Predictive Back animations using the NavigationEvent (androidx.navigationevent) library in Compose Android. Handles Activity setup, parent-child dispatcher scoping in `ViewPagers` or tabs, Compose `NavigationBackHandler`, and migration from legacy `BackHandler` on SDK 36+.
 # navigation-event
 
 Intercept back gestures and run Predictive Back animations using the
@@ -7541,7 +7541,7 @@ Use `outlook-mail --status` for connector state and link management. The binary 
 3. Before `send`, confirm recipients, subject, and body in the c
 
 ## paperclip
-Use for paperclip tasks when requested.
+Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managing routines, or calling Paperclip API endpoints.
 # paperclip
 
 >
@@ -7575,7 +7575,7 @@ There is no dedicated Paperclip tool in your harness. Every Paperclip action is 
    Never embed multiline JSON in `-d '...'` directly, never double curly braces, and never send a JSON object as an escaped string. Everything between `<<'JSON'` and `JSON` is **literal**: `$VARS` and `$(...)` do **not** expand inside a quoted
 
 ## password-auditor
-Review password policy documentation. Recommend unique passwords, passkeys, password managers and MFA. Never collect passwords or process credential dumps.
+Audit password hygiene and authentication controls — policy design, credential exposure checks, and migration to modern auth.
 Review password policy documentation. Recommend unique passwords, passkeys, password managers and MFA. Never collect passwords or process credential dumps.
 
 ## password-manager
@@ -7820,7 +7820,7 @@ Turn the clothes a person already owns into outfits that fit the occasion, the w
 - Keep the number of outfits small; three strong options beat ten weak ones.
 
 ## phishing-tester
-Teach users how to recognize suspicious messages and report them through trusted channels. Use fictional examples and a reporting checklist.
+Run authorized phishing simulations to measure susceptibility, train staff, and strengthen reporting culture — safely and ethically.
 Teach users how to recognize suspicious messages and report them through trusted channels. Use fictional examples and a reporting checklist.
 
 ## pick-ui-library
@@ -8051,7 +8051,7 @@ Each task follows this structure, whether it lands in the markdown task list or 
 **Dependen
 
 ## play-billing-library-version-upgrade
-Use this skill when upgrading or migrating an Android project from any
+Use this skill when upgrading or migrating an Android project from any legacy Google Play Billing Library (PBL) version to the latest stable version of PBL.
 # play-billing-library-version-upgrade
 
 Use this skill when upgrading or migrating an Android project from any
@@ -8307,7 +8307,7 @@ playwright-cli state-save auth.json
 playwri
 
 ## ponytail
-Use for ponytail tasks when requested.
+Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says "ponytail", "be lazy", "simplest solution", "yagni", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.
 # ponytail
 
 >
@@ -8357,7 +8357,7 @@ Never cut: validation at trust boundaries, error handling that prevents data los
 | **ultra** | Also question the request: before building, push back on any part the need does not justify. |
 
 ## ponytail-audit
-Use for ponytail audit tasks when requested.
+Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for "audit this codebase", "review the whole repo", "find bloat", "what can I delete", /ponytail-audit.
 # ponytail-audit
 
 >
@@ -8422,7 +8422,7 @@ tested and fixed later. This is a report the user asked for, so give it in full.
 - Propose the smallest fix that works. Prefer fixes that d
 
 ## ponytail-debt
-Use for ponytail debt tasks when requested.
+List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for "ponytail debt", "what did ponytail defer", "list the shortcuts", /ponytail-debt.
 # ponytail-debt
 
 >
@@ -8468,7 +8468,7 @@ Reads and reports only, changes nothing. To persist it, ask and it writes the
 ledger to a file (e.g. `PONYTAIL-DEBT.md`). One-shot.
 
 ## ponytail-gain
-Use for ponytail gain tasks when requested.
+Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, "what does ponytail save", "ponytail impact".
 # ponytail-gain
 
 >
@@ -8522,7 +8522,7 @@ this card points there instead of inventing one.
 One-shot display. Edits nothing, changes no mode.
 
 ## ponytail-help
-Use for ponytail help tasks when requested.
+Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, "ponytail help", "how do I use ponytail".
 # ponytail-help
 
 >
@@ -8601,7 +8601,7 @@ If `/plugin` is not recognized, your Claude Code is out of date. Update it (`npm
 Full docs + examples: https://github.com/DietrichGebert/ponytail
 
 ## ponytail-review
-Use for ponytail review tasks when requested.
+Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for "review this", "code review", "review the last commit", "review my PR", "is this over-engineered", /ponytail-review.
 # ponytail-review
 
 >
@@ -8812,7 +8812,7 @@ First-use setup:
 6. On HTTP 401, tell the user their token may be expired and to generate a new one at `https://printify.com/app/acc
 
 ## projected-hardware
-Provides instructions and workflows for accessing and managing hardware
+Provides instructions and workflows for accessing and managing hardware on Android XR projected devices, such as audio glasses and display glasses. Use this skill when building experiences for intelligent eyewear in an Android app and you need to access device hardware like the camera and microphone, handle glasses-specific runtime permissions, or manage connection lifecycles using projected context.
 # projected-hardware
 
 Provides instructions and workflows for accessing and managing hardware
@@ -8888,7 +8888,7 @@ One thing per run. If the description spans multiple components ("the dashboard"
 Before designing any
 
 ## r8-analyzer
-Analyzes Android build files and R8 keep rules to identify redundancies,
+Analyzes Android build files and R8 keep rules to identify redundancies, broad package-wide rules, and rules that subsume library consumer keep rules. Use this skill when developers want to optimize their Android app's size, remove redundant or overly broad keep rules, or troubleshoot ProGuard configurations. Don't use for general Gradle build errors, Compose UI performance, or runtime CPU profiling.
 # r8-analyzer
 
 Analyzes Android build files and R8 keep rules to identify redundancies,
@@ -9070,7 +9070,7 @@ Read individual rule files for detailed explanations and code examples:
 - [rules/timing.md](rules/timing.md) - Interpolation curves in Remotion - linear, easing
 
 ## remove-animations
-Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app "feels slow", "has too much animation", "feels over-animated", wants to "tone down the motion", or asks what animations to remove. For finding places that should animate, use fi
+Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app "feels slow", "has too much animation", "feels over-animated", wants to "tone down the motion", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.
 # remove-animations
 
 Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app "feels slow", "has too much animation", "feels over-animated", wants to "tone down the motion", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.
@@ -9115,7 +9115,7 @@ Is it triggered by the keyboard (shortcut, command palette, focus jump, arrow-ke
 └── Yes → DELETE. Rayca
 
 ## restock
-Turns what is actually selling into a reorder decision and gets it all the way into the books — computes sales velocity and conservative stockout dates per item, sizes the reorder, drafts the purchase order and the vendor email, and then stages the matching entry so the bill matches against the PO when it arrives. Flags the money sitting still too, so dead stock gets cleared instead of reordered. Runs on Shopify, Square, or an uploaded sales and stock CSV, and deepens with Qu
+Turns what is actually selling into a reorder decision and gets it all the way into the books — computes sales velocity and conservative stockout dates per item, sizes the reorder, drafts the purchase order and the vendor email, and then stages the matching entry so the bill matches against the PO when it arrives. Flags the money sitting still too, so dead stock gets cleared instead of reordered. Runs on Shopify, Square, or an uploaded sales and stock CSV, and deepens with QuickBooks, Gmail or M365, Calendar, and NetSuite. No PO is sent and no vendor is emailed without approval. Use it when the owner says "what do I need to reorder," "am I going to run out," "restock," "we keep running out of filters," "draft a PO for my supplier," or "how much cash is sitting in the warehouse."
 # Restock
 
 Turns what is actually selling into a reorder decision and gets it all the way into the books — computes sales velocity and conservative stockout dates per item, sizes the reorder, drafts the purchase order and the vendor email, and then stages the matching entry so the bill matches against the PO when it arrives. Flags the money sitting still too, so dead stock gets cleared instead of reordered. Runs on Shopify, Square, or an uploaded sales and stock CSV, and deepens with QuickBooks, Gmail or M365, Calendar, and NetSuite. No PO is sent and no vendor is emailed without approval. Use it when the owner says "what do I need to reorder," "am I going to run out," "restock," "we keep running out of filters," "draft a PO for my supplier," or "how much cash is sitting in the warehouse.
@@ -9156,7 +9156,7 @@ For the approved lines, `inventory-planner` drafts a purchase order per vendor a
 **Gate — both wait for an explicit yes, separately from Step 1.** Approving the buy list is agreeing on what to order. Sending the PO is committing the
 
 ## restore-credentials
-Provides knowledge and workflows to implement Android's Restore Credentials
+Provides knowledge and workflows to implement Android's Restore Credentials feature using the androidx.credentials library. Use this skill to create, sign in with, and delete restore keys, enabling silent user sign-in on new devices after a restore. It covers version compatibility, dependencies, server-side prerequisites, and the complete client-side implementation for creating, retrieving, and clearing restore keys.
 # restore-credentials
 
 Provides knowledge and workflows to implement Android's Restore Credentials
@@ -9329,7 +9329,7 @@ School email arrives in a flood: permission slips, fee notices, schedule changes
 - Ask once for missing facts, then sort with what you have.
 
 ## scroll-craft
-Use for scroll craft tasks when requested.
+Build premium scroll-driven landing pages for service, product, food, and drink brands. Plan the visitor journey, page grammar, emotional peak, and bespoke signature move. Create dimensional heroes with independent visual planes, restrained motion, and separate mobile composition. Use supplied photos and footage or generate photoreal assets through kie.ai, write semantic HTML, and verify desktop, mobile, and reduced-motion scroll states visually. Use for "scrollcraft", "scroll craft", "layered hero", "premium hero", "cinematic hero", "scrollytelling", "scroll animation site", "a site where scrolling plays a video", "Apple-style landing page", "3D scroll world", "interactive landing page", "make my brand a scroll experience", "this looks like a template", or requests for a distinctive website that feels like an experience rather than a document.
 # scroll-craft
 
 >
@@ -9397,7 +9397,7 @@ Read [references/approved-collection.md](references/approved-collection.md)
 before pla
 
 ## security-and-hardening
-Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings,
+Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.
 # security-and-hardening
 
 Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.
@@ -9449,7 +9449,7 @@ If you can't name the trust boundaries for a feature, you're not ready to secure
 - **Parameterize all database queries** — never concatenate user input i
 
 ## security-audit
-Explain secure design and defensive configuration. Document data access boundaries, update policies, backup ownership and incident response responsibilities.
+Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.
 Explain secure design and defensive configuration. Document data access boundaries, update policies, backup ownership and incident response responsibilities.
 
 ## security-auditor
@@ -9597,7 +9597,7 @@ return null;
 1. DEPLO
 
 ## shopify-development
-Build Shopify apps, extensions, and themes using the GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid.
+Build Shopify apps, extensions, themes using GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid. TRIGGER: "shopify", "shopify app", "checkout extension", "admin extension", "POS extension", "shopify theme", "liquid template", "polaris", "shopify graphql", "shopify webhook", "shopify billing", "app subscription", "metafields", "shopify functions"
 # Shopify Development Skill
 
 Build Shopify apps, extensions, and themes using the GraphQL Admin API, Shopify CLI, Polaris UI, and Liquid.
@@ -10219,7 +10219,7 @@ Fetch the specific documentation page for the feature you're implementing. Not t
 - Your own tr
 
 ## spec-driven-development
-Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying. Use when evolving a shipped spec — scoping a V1,
+Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying. Use when evolving a shipped spec — scoping a V1, deferring ideas to a V2 backlog, or writing a follow-up spec for a change to an existing feature.
 # spec-driven-development
 
 Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying. Use when evolving a shipped spec — scoping a V1, deferring ideas to a V2 backlog, or writing a follow-up spec for a change to an existing feature.
@@ -10332,7 +10332,7 @@ A merchant's own ordering storefront — website, app, or white-label — is the
 **The commission math.** Marketplaces charge 15–30% per order; a first-party storefront costs payment processing (~3%) plus platform fees. At even modest volume, the margin difference funds 
 
 ## story-animator
-Make a narrated 2D animated story video (kids' story, bedtime story, fable, festival story, short animated film) where every frame is drawn in code with Remotion, the narration is an ElevenLabs voice, and there is optional music and sound effects. No AI image or video generation. Use whenever someone asks to make, animate or create a story video, cartoon, 2D animation, animated short or kids' video from an idea, e.g. "use story-animator to make a 60-second story about a littl
+Make a narrated 2D animated story video (kids' story, bedtime story, fable, festival story, short animated film) where every frame is drawn in code with Remotion, the narration is an ElevenLabs voice, and there is optional music and sound effects. No AI image or video generation. Use whenever someone asks to make, animate or create a story video, cartoon, 2D animation, animated short or kids' video from an idea, e.g. "use story-animator to make a 60-second story about a little robot who finds a flower".
 # story-animator
 
 Make a narrated 2D animated story video (kids' story, bedtime story, fable, festival story, short animated film) where every frame is drawn in code with Remotion, the narration is an ElevenLabs voice, and there is optional music and sound effects. No AI image or video generation. Use whenever someone asks to make, animate or create a story video, cartoon, 2D animation, animated short or kids' video from an idea, e.g. "use story-animator to make a 60-second story about a little robot who finds a flower".
@@ -10482,7 +10482,7 @@ Auth contract:
    creation/update times.
 
 ## test-driven-development
-Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing functionality. Use when asked to add tests to a function, fix a bug in it or change its behavior, even when the code is pasted inline, the request does not mention tests and the answer looks obvious from reading it. The skill wri
+Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing functionality. Use when asked to add tests to a function, fix a bug in it or change its behavior, even when the code is pasted inline, the request does not mention tests and the answer looks obvious from reading it. The skill writes the failing test first and changes the function second, never the change alone.
 # test-driven-development
 
 Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing functionality. Use when asked to add tests to a function, fix a bug in it or change its behavior, even when the code is pasted inline, the request does not mention tests and the answer looks obvious from reading it. The skill writes the failing test first and changes the function second, never the change alone.
@@ -10580,7 +10580,7 @@ Turn real praise from customers into usable testimonials without inventing words
 - If permission is refused or never answered, the draft stays marked do not use, and no follow-up pressure message is written.
 
 ## testing-setup
-Analyze and create a testing strategy for Android apps - install testing
+Analyze and create a testing strategy for Android apps - install testing libraries, set up test infrastructure, create harnesses for unit tests, UI tests, screenshot tests, and end-to-end tests.
 # testing-setup
 
 Analyze and create a testing strategy for Android apps - install testing
@@ -10733,7 +10733,7 @@ Turn a pile of trip receipts and a mileage note into a clean expense report: eve
 - State the rate and the policy limits used, so the user can check them against the real policy.
 
 ## ui-ux-pro-max
-UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types,
+UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.
 # UI/UX Pro Max - Design Intelligence
 
 Searchable local UI/UX guidance: 80 searchable styles (51 active), 194 product palettes and exact reasoning profiles, 74 font pairings, 141 UX guidelines, 105 curated icons, 20 GSAP presets, 25 chart types, and 23 technology stacks.
@@ -10770,7 +10770,7 @@ For the full rule list per category (all 141 UX guidelines with rationale), read
 Run these examples from the directory containing this SKILL.md. To keep your shell in the project, replace `scripts/search.py` with its quoted absolute path in
 
 ## unslop
-Keeps AI tells (slop) out of everything you produce and strips them from existing content. Use it whenever you write or change code, tests, comments, or docstrings; name anything, including variables, functions, files, modules, classes, projects, products, services, or invented people and companies; write prose of any kind, technical or creative, such as docs, READMEs, release notes, postmortems, reports, UI copy, landing and marketing copy, fiction, and essays; draft an emai
+Keeps AI tells (slop) out of everything you produce and strips them from existing content. Use it whenever you write or change code, tests, comments, or docstrings; name anything, including variables, functions, files, modules, classes, projects, products, services, or invented people and companies; write prose of any kind, technical or creative, such as docs, READMEs, release notes, postmortems, reports, UI copy, landing and marketing copy, fiction, and essays; draft an email, Slack message, or any other message to a named recipient; or design or style a frontend. Use it even when the task is small or routine and the user never mentions style, slop, or AI. Also use it whenever the user asks to clean up, rewrite, de-slop, or humanize existing content, remove AI tells, audit content for AI artifacts, or make something sound less AI-generated.
 # unslop
 
 This file contains no rules. The rules live in `references/`, one file per surface, and they only work if you read them before producing anything. Do not generate first and check after; the point is that the rules shape the output from the start.
@@ -10810,7 +10810,7 @@ Two pairings are easy to miss: code that introduces any name also needs `naming.
 The goal is content shaped by its actual subject, audience, and intent, not a recognizable "anti-AI" style, which is just a different uniform. If applying a rule pushes the output toward sameness, look harder at what this specific content needs. In de-slop mode, when a flagged pattern is genuinely the clearest way to say the thing, leave it alone.
 
 ## upskill
-Use for upskill tasks when requested.
+Compares tracked job postings against the candidate profile to identify skill gaps and generate a prioritized learning plan with study resources. Triggers on: /upskill, upskill, skill gaps, what should I learn, learning plan
 # upskill
 
 >
@@ -10966,7 +10966,7 @@ When you encounter inconsistencies, conflicting requirements, or unclear specifi
 **Bad:** Silently picking on
 
 ## verified-email
-Provides a complete workflow for implementing verified email retrieval
+Provides a complete workflow for implementing verified email retrieval on Android Credential Manager API. Use this skill to integrate a secure, OTP-less email verification flow into an Android app. This skill solves the problem of high-friction sign-up processes by leveraging cryptographically verified credentials from trusted providers like Google.
 # verified-email
 
 Provides a complete workflow for implementing verified email retrieval
@@ -11043,7 +11043,7 @@ Look for:
 ### 2. Locate A
 
 ## verify_live_status_before_reporting
-## Check the terminal state first
+Verify the actual final state before reporting a result. Use before saying that a task, upload, job or stream is live, finished or failed.
 # Verify Live Status and Resume Blocked Work
 
 ## Check the terminal state first
@@ -11549,7 +11549,7 @@ Turn a broken product and a warranty document into a claim that is ready to send
 - Keep the draft short and factual, with no extra blame or apology.
 
 ## wear-compose-m3
-Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear
+Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear Compose Material3) watch and wearable apps. Covers creating, updating, and migrating projects (Material 2.5 and Horologist migration) using androidx.wear.compose.material3, androidx.wear.compose.foundation, and androidx.wear.compose.navigation3, including AppScaffold, ScreenScaffold, TransformingLazyColumn, ambient mode, and previews.
 # wear-compose-m3
 
 Guidance for Wear OS Compose Material3 (Wear Compose Material 3 / Wear
@@ -11588,7 +11588,7 @@ features.
 6. Expect screenshot tests to fail when migrating or updating components: expected defaults for padding and positioning 
 
 ## wear-widgets
-Create, migrate, update, and verify Wear OS widgets using Glance Wear
+Create, migrate, update, and verify Wear OS widgets using Glance Wear and Remote Compose in an Android project. Use this skill when implementing GlanceWearWidget, GlanceWearWidgetService, WearWidgetDocument, Remote Compose UI primitives (RemoteColumn, RemoteRow, RemoteBox, RemoteText, RemoteImage, RemoteButton), local state with rememberMutableRemoteInt and valueChange, click actions with pendingIntentAction, widget provider XML containers (SMALL and LARGE), rectangular widget picker PNG previews, or migrating legacy ProtoLayout TileService tiles to Wear OS widgets. Don't use for mobile home screen AppWidgetProvider or GlanceAppWidget implementations, watch face complications, or full-screen Wear OS activities.
 # wear-widgets
 
 Create, migrate, update, and verify Wear OS widgets using Glance Wear
@@ -11810,7 +11810,7 @@ Never print tokens or credentials.
 2. Prefer `query --category <CAT>` over the legacy commands. Field names are snake_case with units in the name (`body_mass_kg`, `step_count`, `hr_average_bpm`, `sleep_total_duration_sec`) — never expose Withings's numeric meas-type IDs to t
 
 ## write-swift
-How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixin
+How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.
 # write-swift
 
 How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.
@@ -11888,7 +11888,7 @@ Turn a pile of sale listings into one sensible driving route for a morning, orde
 - If two sales open at the same time in opposite directions, ask the user which matters more instead of guessing.
 
 ## youtube-automation-agent
-Open-source, self-hosted Node.js agent that runs a YouTube channel end to end:
+Set up and run a self-hosted Node.js agent for a YouTube channel: topic research, scripts, narration, visuals, video assembly, metadata, scheduling and analytics. Use when automating a channel. Publishing needs the owner's approval.
 # YouTube Automation Agent (darkzOGx)
 
 Open-source, self-hosted Node.js agent that runs a YouTube channel end to end:

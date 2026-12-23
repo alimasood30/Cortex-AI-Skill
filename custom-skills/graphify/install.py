@@ -344,7 +344,7 @@ def _copy_skill_file(platform_name: str, *, project: bool = False, project_dir: 
     ``skill_refs``), any orphan ``references/`` left by a prior progressive
     install is removed so the on-disk layout matches the package.
     """
-    skill_file = "skill.md" if platform_name == "gemini" else _PLATFORM_CONFIG[platform_name]["skill_file"]
+    skill_file = "skill-claude.md" if platform_name == "gemini" else _PLATFORM_CONFIG[platform_name]["skill_file"]
     skill_src = Path(__file__).parent / skill_file
     if not skill_src.exists():
         print(f"error: {skill_file} not found in package - reinstall graphify", file=sys.stderr)
@@ -749,7 +749,7 @@ def _register_always_on_block(target: Path, prefix: str, registration: str) -> N
         )
 _PLATFORM_CONFIG: dict[str, dict] = {
     "claude": {
-        "skill_file": "skill.md",
+        "skill_file": "skill-claude.md",
         "skill_dst": Path(".claude") / "skills" / "graphify" / "SKILL.md",
         "claude_md": True,
         "skill_refs": "claude",
@@ -830,14 +830,14 @@ _PLATFORM_CONFIG: dict[str, dict] = {
     },
     "codebuddy": {
         # Reuses claude's split bundle (shares skill.md).
-        "skill_file": "skill.md",
+        "skill_file": "skill-claude.md",
         "skill_dst": Path(".codebuddy") / "skills" / "graphify" / "SKILL.md",
         "claude_md": False,
         "skill_refs": "claude",
     },
     "antigravity": {
         # Rides claude's split bundle (shares skill.md).
-        "skill_file": "skill.md",
+        "skill_file": "skill-claude.md",
         "skill_dst": Path(".agents") / "skills" / "graphify" / "SKILL.md",
         "claude_md": False,
         "skill_refs": "claude",
@@ -857,7 +857,7 @@ _PLATFORM_CONFIG: dict[str, dict] = {
     },
     "kimi": {
         # Reuses claude's split bundle (shares skill.md).
-        "skill_file": "skill.md",
+        "skill_file": "skill-claude.md",
         "skill_dst": Path(".kimi") / "skills" / "graphify" / "SKILL.md",
         "claude_md": False,
         "skill_refs": "claude",

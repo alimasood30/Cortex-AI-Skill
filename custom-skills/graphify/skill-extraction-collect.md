@@ -1,6 +1,6 @@
 # Graphify — Step 3 (B3–Part C): collect, cache, merge
 
-> Detail file for `skill.md` (same directory). Run these blocks verbatim. Here `references/…` means `skills/claude/references/…` relative to this directory.
+> Detail file for `skill-claude.md` (same directory). Run these blocks verbatim. Here `references/…` means `skills/claude/references/…` relative to this directory.
 
 **Step B3 - Collect, cache, and merge**
 

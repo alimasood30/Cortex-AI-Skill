@@ -1,5 +1,7 @@
 # Cortex team
 
+First install every skill the team uses with `py -3 install.py --all` on Windows or `python3 install.py --all` on Ubuntu. The starter install covers only a few of them.
+
 Run `py -3 team.py` on Windows or `python3 team.py` on Ubuntu from this folder. Restart Codex. The installer creates 22 user profiles in the Codex agents directory and one manager skill in ~/.agents/skills/mike. It replaces previously generated files on rerun. Keep customizations in [team.json](team.json).
 
 To rename someone, edit the first quoted value inside the role's brackets in team.json, save and run the installer again. Keep the role key unchanged. The manager shortcut stays `$mike`.

@@ -1,6 +1,6 @@
 ---
 name: beyondgtaclips
-description: "Beyond Tahir's GTA 6 clipping studio. Guides the user step by step (how many clips, last 24h/48h/week, which of 5 styles; default style 1 Hook card), finds the most viewed GTA 6 streams, skips menus and waiting, picks the funniest and most shocking gameplay moments, and cuts clean 9:16 reels for TikTok, Reels, Shorts and Facebook with hook text, captions, sound design and a posting pack (A/B hooks, caption, hashtags). Five styles: hook card, stack, bubble, cinematic, breaking news. Works in Claude (Claude Code / desktop) and ChatGPT (Codex), also Kimi, MiniMax, Gemini, or with no AI; free and local, no API keys. Any game with --topic. Use whe"
+description: "Beyond Tahir's GTA 6 clipping studio. Guides the user step by step (how many clips, last 24h/48h/week, which of 5 styles; default style 1 Hook card), finds the most viewed GTA 6 streams, skips menus and waiting, picks the funniest and most shocking gameplay moments, and cuts clean 9:16 reels for TikTok, Reels, Shorts and Facebook with hook text, captions, sound design and a posting pack (A/B hooks, caption, hashtags). Five styles: hook card, stack, bubble, cinematic, breaking news. Works in Claude (Claude Code / desktop) and ChatGPT (Codex), also Kimi, MiniMax, Gemini, or with no AI; free and local, no API keys. Any game with --topic. Use when the user wants viral clips from game streams."
 ---
 
 # beyondgtaclips

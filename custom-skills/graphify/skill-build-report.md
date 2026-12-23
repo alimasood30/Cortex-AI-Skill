@@ -1,6 +1,6 @@
 # Graphify — Steps 4–9: build, label, export, report
 
-> Detail file for `skill.md` (same directory). Run these blocks verbatim. Here `references/…` means `skills/claude/references/…` relative to this directory.
+> Detail file for `skill-claude.md` (same directory). Run these blocks verbatim. Here `references/…` means `skills/claude/references/…` relative to this directory.
 
 ### Step 4 - Build graph, cluster, analyze, generate outputs
 

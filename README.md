@@ -31,7 +31,7 @@ Codex reads user skills from `~/.agents/skills` on each machine. For one project
 | Remove filler | [unslop](custom-skills/unslop/) | Remove generic claims from this page |
 | Interactive illustration | [hairline-create](custom-skills/hairline-create/) and [hairline-adopt](custom-skills/hairline-adopt/) | Create an isometric figure or adapt my SVG |
 
-New folders include upstream commit links in SOURCE.md and license notices. The installer copies files locally without running third-party scripts. Individual features may need Python, Node.js or project packages. Other legacy folders may require conversion for Codex.
+New folders include upstream commit links in SOURCE.md (UPSTREAM.md in hairline-create) and license notices. The installer copies files locally without running third-party scripts. Individual features may need Python, Node.js or project packages. Other legacy folders may require conversion for Codex.
 
 ## Preferences across laptops
 

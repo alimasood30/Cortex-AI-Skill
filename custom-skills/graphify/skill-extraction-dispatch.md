@@ -1,6 +1,6 @@
 # Graphify — Step 3 (Part A + Part B through B2): extract and dispatch
 
-> Detail file for `skill.md` (same directory). Run these blocks verbatim. Here `references/…` means `skills/claude/references/…` relative to this directory.
+> Detail file for `skill-claude.md` (same directory). Run these blocks verbatim. Here `references/…` means `skills/claude/references/…` relative to this directory.
 
 ### Step 3 - Extract entities and relationships
 
